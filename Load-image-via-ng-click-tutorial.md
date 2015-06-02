@@ -18,7 +18,7 @@ General use for loading an image is to use the <code>img-cropper-fileread</code>
 
 > Example
 > ```javascript
-> <a href="#" ng-click="filepicker.load('#fileInput')" img-cropper-fileread-call control="filepicker">click me</a>
+> <a href ng-click="filepicker.load('#fileInput')" img-cropper-fileread-call control="filepicker">click me</a>
 > ```
 
 <a class="jsbin-embed" href="http://jsbin.com/loheru/2/edit?html,js,output">Example with JSBin</a><script src="http://static.jsbin.com/js/embed.js"></script>
