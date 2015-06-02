@@ -1,4 +1,4 @@
-General use for loading an image is to use the <code>img-cropper-fileread</code> directive on an _input_ element. However, it is also possible to load an image using an _anchor_ or _button_ element. This can be achieved by implementing the following.
+General use for loading an image is to use the <code>img-cropper-fileread</code> directive on an _input_ element. However, it is also possible to load an image using an <code>ng-click</code> directive which can be added to elements such as an anchor. This can be achieved by implementing the following.
 
 1. An _input element_ is still required but can be hidden using <code>ng-hide</code>. The input element needs an id tag but can be called anything. Add to this element the <code>img-cropper-fileread</code> directive.
 
